@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王绛 | 个人名片主页</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: #fff;
+            width: 100%;
+            max-width: 480px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+            padding: 35px 30px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #2563eb;
+            margin: 0 auto 18px;
+        }
+
+        .name {
+            font-size: 26px;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 6px;
+        }
+
+        .title {
+            color: #2563eb;
+            font-size: 16px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .desc {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .section {
+            text-align: left;
+            margin: 25px 0;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1f2937;
+            border-left: 4px solid #2563eb;
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin: 12px 0;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .info-item i {
+            color: #2563eb;
+            width: 24px;
+            margin-right: 10px;
+        }
+
+        .img-group {
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+            margin: 15px 0;
+        }
+
+        .img-group img {
+            width: 100%;
+            border-radius: 8px;
+            object-fit: cover;
+            height: 90px;
+        }
+
+        .champ-img {
+            width: 100%;
+            border-radius: 12px;
+            margin: 12px 0;
+        }
+
+        .social {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 30px;
+        }
+
+        .social a {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: #2563eb;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .social a:hover {
+            background: #1d4ed8;
+            transform: translateY(-3px);
+        }
+
+        .tag-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            padding: 4px 10px;
+            background: #eff6ff;
+            color: #2563eb;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- 已替换为你的圣诞橘猫头像 -->
+        <img src="https://i.imgur.com/4xGzDvL.jpg" alt="王绛的头像" class="avatar">
+        
+        <h2 class="name">王绛</h2>
+        <p class="title">江大 | 计算机中澳2+2 大二学生</p>
+        <p class="desc">
+            即将前往澳大利亚布里斯班<br>
+            就读昆士兰大学，未来深耕AI领域
+        </p>
+
+        <div class="section">
+            <h3 class="section-title">专业技能</h3>
+            <div class="info-item">
+                <i class="fas fa-code"></i>
+                <span>精通 C++、数据结构、数字逻辑</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-microchip"></i>
+                <span>熟练使用 Quartus 开发软件</span>
+            </div>
+            <div class="info-item">
+                <i class="fab fa-python"></i>
+                <span>现阶段主攻 Python 开发</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">兴趣爱好</h3>
+            <div class="info-item">
+                <i class="fas fa-table-tennis"></i>
+                <span>羽毛球、网球、无畏契约</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-trophy"></i>
+                <span>EDG 忠实粉丝｜仁川全球冠军</span>
+            </div>
+            <div class="img-group">
+                <img src="https://s.ndtvimg.com/images/content/2024/12/16/edg-kangkang.jpg" alt="康康">
+                <img src="https://www.dexerto.com/cdn-cgi/image/width=3840,quality=75,format=auto/2024/12/16/edg-zhaozhao-vct-champs.jpg" alt="张钊">
+                <img src="https://assets.reedpopcdn.com/edg-qiuqiu-1734351208237.jpg" alt="球球">
+            </div>
+            <img class="champ-img" src="https://i.postimg.cc/02N7h6X7/edg-incheon-champ.jpg" alt="EDG仁川夺冠">
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">学习路线 & 职业规划</h3>
+            <div class="info-item">
+                <i class="fas fa-route"></i>
+                <span>当前：Python 基础深耕</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-robot"></i>
+                <span>未来：API开发、Agent 智能体</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-briefcase"></i>
+                <span>方向：人工智能/AI 相关岗位</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-globe"></i>
+                <span>优先澳洲就业，备选回国发展</span>
+            </div>
+            <div class="tag-wrap">
+                <span class="tag">AI</span>
+                <span class="tag">Agent</span>
+                <span class="tag">Python</span>
+                <span class="tag">留学</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="section-title">联系我</h3>
+            <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <span>+86 15950665660</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span>wzy2713478831@outlook.com</span>
+            </div>
+        </div>
+
+        <div class="social">
+            <a href="mailto:wzy2713478831@outlook.com" target="_blank" title="邮箱">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="#" target="_blank" title="GitHub主页">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="tel:+8615950665660" title="电话">
+                <i class="fas fa-phone"></i>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
